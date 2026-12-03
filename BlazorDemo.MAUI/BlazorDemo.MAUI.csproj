@@ -59,6 +59,7 @@
     <PackageReference Include="DevExpress.Maui.CollectionView" Version="26.1.*" />
     <PackageReference Include="DevExpress.Maui.Controls" Version="26.1.*" />
     <PackageReference Include="DevExpress.Maui.Editors" Version="26.1.*" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebView.Maui" Version="$(MauiVersion)" />
   </ItemGroup>
   <ItemGroup> 
     <ProjectReference Include="..\BlazorDemo.Shared\BlazorDemo.Shared.csproj" />
