@@ -22,7 +22,6 @@ namespace BlazorDemo.MAUI
             builder.UseDevExpressEditors();
             builder.Services.AddMauiBlazorWebView();
             builder.Services.AddDevExpressBlazor(options => {
-                options.BootstrapVersion = DevExpress.Blazor.BootstrapVersion.v5;
                 options.SizeMode = DevExpress.Blazor.SizeMode.Large;
             });
             builder.Services.AddSingleton<IIssuesDataProvider, IssuesDataProvider>();
