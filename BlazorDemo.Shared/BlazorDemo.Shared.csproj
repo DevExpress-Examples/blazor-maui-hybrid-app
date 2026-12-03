@@ -19,7 +19,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="DevExpress.Blazor" Version="24.2.*" />
+    <PackageReference Include="DevExpress.Blazor" Version="26.1.*" />
     <PackageReference Include="Microsoft.AspNetCore.Components.Web" Version="9.0.0" />
 
   </ItemGroup>
