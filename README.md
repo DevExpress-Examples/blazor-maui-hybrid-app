@@ -13,6 +13,7 @@ This demo example shows how to utilize DevExpress Blazor and .NET MAUI component
 
 <img src="media/hybrid-view.png" alt=".NET MAUI Blazor Hybrid view" height="400">
 
+<br>
 This page uses the DevExpress Blazor Grid to display a list of tasks. When the app is viewed on smaller screen sizes, adaptive triggers reduce the number of columns and display a column chooser button. 
 
 The code for this view is shared between MAUI and Blazor Server apps. The MAUI version uses a larger size mode.
@@ -25,6 +26,7 @@ The code for this view is shared between MAUI and Blazor Server apps. The MAUI v
 
 <img src="media/maui-views.png" alt="Views built with the DevExpress for .NET MAUI library" height="400">
 
+<br>
 
 ### Login View
 
